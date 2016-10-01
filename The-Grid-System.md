@@ -1,7 +1,3 @@
-# The Responsive Grid
----------------------------
-
-## The Grid System
 The Grid system is responsive, and the columns will re-arrange depending on the screen size: On a big screen it might look better with the content organized in three columns, but on a small screen it would be better if the content items were stacked on top of each other.
 
 > Tip: Remember that grid columns should add up to twelve for a row. More than that, columns will stack no matter the viewport.
