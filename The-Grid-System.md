@@ -52,7 +52,7 @@ responsiveLayout.addRow(row);
 ```
 
 
-The following example shows how to get a three equal-width columns starting at tablets and scaling to large desktops. On mobile phones, the columns will automatically stack:```java
+The following example shows how to get a three equal-width columns starting at tablets and scaling to large desktops. On mobile phones, the columns will automatically stack:
 
 ```java
 
