@@ -5,9 +5,9 @@ The following example shows a simple "stacked-to-horizontal" two-column layout, 
 ```java
 
 ResponsiveLayout responsiveLayout = new ResponsiveLayout();
-Row row = new Row();
+ResponsiveRow row = new ResponsiveRow();
 
-Column column1 = new Column();
+ResponsiveColumn column1 = new ResponsiveColumn();
 column1.addRule(DisplaySize.XS,12)
 column1.addRule(DisplaySize.MD,6)
 
@@ -29,15 +29,15 @@ The following example shows how to get a three equal-width columns starting at t
 ```java
 
 ResponsiveLayout responsiveLayout = new ResponsiveLayout();
-Row row = new Row();
+ResponsiveRow row = new ResponsiveRow();
 
-Column column1 = new Column();
+ResponsiveColumn column1 = new ResponsiveColumn();
 column1.addRule(DisplaySize.XS,4)
 
-Column column2 = new Column();
+ResponsiveColumn column2 = new ResponsiveColumn();
 column2.addRule(DisplaySize.XS,4)
 
-Column column3 = new Column();
+ResponsiveColumn column3 = new ResponsiveColumn();
 column3.addRule(DisplaySize.XS,4)
 
 row.addColumn(column1);
