@@ -27,7 +27,7 @@
 					// ResponsiveLayouts have rows
 					// Our first row will contain our 2 Columns
 					// The Menu Column & the Main Column
-                Row rootRow = new Row();
+                ResponsiveRow rootRow = new ResponsiveRow();
                 rootRow.setHeight("100%");
                 responsiveLayout.addRow(rootRow);
 ```
@@ -46,12 +46,12 @@
 					// on the size of the screen we are on.
 					// So for the side menu it takes up 12/12 spaces on a mobile phone and tablet
 					// Then on computer screens and wide screen monitors it only takes up 2/12;
-                Column sideMenuCol = new Column(12, 12, 2, 2);
+                ResponsiveColumn sideMenuCol = new ResponsiveColumn(12, 12, 2, 2);
 
                 // The main Column also takes up 12/12 on the mobile and tablet.
                 // But for computer screens we want to have it to the right of the Menu
                 // so we tell it 10/12
-                Column mainSectionCol = new Column(12, 12, 10, 10);
+                ResponsiveColumn mainSectionCol = new ResponsiveColumn(12, 12, 10, 10);
 
                 rootRow.addColumn(sideMenuCol);
                 rootRow.addColumn(mainContentCol);
@@ -78,11 +78,11 @@ ___________________________________________
 					// The menu itself is just a Row
 					// Oh did i mention that rows and columns are nestable - Rad
 
-                Row menu = new Row();
+                ResponsiveColumn menu = new ResponsiveColumn();
 
 					// This is the profile image we just set 12
 					// because no matter what we want 12/12 spaces taken
-                Column profileCol = new Column(12);
+                ResponsiveColumn profileCol = new ResponsiveColumn(12);
                 profileCol.setComponent(image);
 
 					// For the menu buttons they need to be going from top to bottom
@@ -98,14 +98,14 @@ ___________________________________________
 					// 3+3+3+3 = 12
 					// 4 buttons will fit perfectly in one row
 
-                Column homeCol = new Column(12, 3, 12);
+                ResponsiveColumn homeCol = new ResponsiveColumn(12, 3, 12);
                 homeCol(/* button, label, etc */);
 
-                Column testersCol = new Column(12, 3, 12);
+                ResponsiveColumn testersCol = new ResponsiveColumn(12, 3, 12);
                 testersCol(/* button, label, etc */);
                 testersCol(Column.DisplaySize.XS, false);
 
-                Column analyzeCol = new Column(12, 3, 12);
+                ResponsiveColumn analyzeCol = new ResponsiveColumn(12, 3, 12);
                 analyzeCol(/* button, label, etc */);
 
                 // We can also set the visibility depending on what screen they are on
@@ -113,7 +113,7 @@ ___________________________________________
 
                 analyzeCol(Column.DisplaySize.XS, false);
 
-                Column reportCol = new Column(12, 3, 12);
+                ResponsiveColumn reportCol = new ResponsiveColumn(12, 3, 12);
                 reportCol(/* button, label, etc */);
                 reportCol(Column.DisplaySize.XS, false);
 
@@ -145,8 +145,8 @@ ___________________________________________
 
 					// simple row with one column that takes 3/12 spaces
 					// and then the row centers that column to the middle
-                Row titleRow = new Row();
-                Column titleCol = new Column(3);
+                ResponsiveRow titleRow = new ResponsiveRow();
+                ResponsiveColumn titleCol = new ResponsiveColumn(3);
                 titleRow.setDefaultComponentAlignment(Alignment.MIDDLE_CENTER);
 
                 Label title = new Label("Test Subjects");
@@ -159,7 +159,7 @@ ___________________________________________
 
 					// Here we have a new Row just for the test subjects
 
-                Row testSubjectsRow = new Row();
+                ResponsiveRow testSubjectsRow = new ResponsiveRow();
 
                 for (int x = 0; x < 10; x++) {
 
@@ -169,7 +169,7 @@ ___________________________________________
                 // 4/12 on computer screens
                 // 3/12 on wide computer screens
 
-                    Column testerCol = new Column(12, 6, 4, 3);
+                    ResponsiveColumn testerCol = new ResponsiveColumn(12, 6, 4, 3);
                     testerCol.setComponant(new Panel());
                     testSubjectsRow.addColumn(testerCol);
 
