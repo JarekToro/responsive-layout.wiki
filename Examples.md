@@ -32,13 +32,16 @@ ResponsiveLayout responsiveLayout = new ResponsiveLayout();
 ResponsiveRow row = new ResponsiveRow();
 
 ResponsiveColumn column1 = new ResponsiveColumn();
-column1.addRule(DisplaySize.XS,4)
+column2.addRule(DisplaySize.XS,12)
+column1.addRule(DisplaySize.MD,4)
 
 ResponsiveColumn column2 = new ResponsiveColumn();
-column2.addRule(DisplaySize.XS,4)
+column2.addRule(DisplaySize.XS,12)
+column2.addRule(DisplaySize.MD,4)
 
 ResponsiveColumn column3 = new ResponsiveColumn();
-column3.addRule(DisplaySize.XS,4)
+column2.addRule(DisplaySize.XS,12)
+column3.addRule(DisplaySize.MD,4)
 
 row.addColumn(column1);
 row.addColumn(column2);
