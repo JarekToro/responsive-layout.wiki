@@ -30,7 +30,7 @@ _Crucial Component works similar to a `HorizontalLayout`. Its job is to hold all
     - _When called it applies the Margin to itself then returns itself back._
 - `withSmallMargin(boolean margin)` -> `ResponsiveRow`
     - _When called it applies the Small Margin to itself then returns itself back._
-    - **Unlike calling `.setMarginSmall` you do not need to call 'setMargin(true)' first.**
+    - **Unlike calling `.setMarginSmall` you do not need to call `setMargin(true)` first.**
 - `withSpacing(boolean spacing)` -> `ResponsiveRow`
     - _When called it applies the Spacing to itself then returns itself back._
 - `withVerticalSpacing(boolean spacing)` -> `ResponsiveRow`
