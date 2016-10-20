@@ -39,7 +39,7 @@ _Crucial Component works similar to a `HorizontalLayout`. Its job is to hold all
     - _When called it applies the Horizontal Spacing to itself then returns itself back._
 - `addColumn()` -> `ResponsiveColumn`
     - _Convenience Method that add a `ResponsiveColumn` to itself then returns the `ResponsiveColumn`._
-    - _Basically this method does this for you_ 
+    - _In effect it does this for you_ 
     ````java  
         ResponsiveColumn column = new ResponsiveColumn();
         self.addColumn(ResponsiveColumn);
