@@ -12,6 +12,9 @@ _This is at the core of the layout, its only purpose is to hold the ResponsiveRo
 - `addRow(Responsive row)`
     - _Adds a row to the layout similar to `.addComponent(Component component)`._
 
+
+### Convenience Methods
+
 - `addRow()` -> `ResponsiveRow`
     - _Convenience Method that add a row to itself then returns the Row._
     - _Basically this method does this for you_ 
