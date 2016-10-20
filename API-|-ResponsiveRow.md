@@ -18,7 +18,7 @@ _Crucial Component works similar to a `HorizontalLayout`. Its job is to hold all
     - _Adds a smaller margin **in between (Horizontal Only)** the `ResponsiveColumns` ._
 - `setDefaultComponentAlignment(Alignment alignment)`
     - _Sets the alignment of the `ResponsiveColumns` it holds._
-    - **Currently only applies to all `ResponsiveColumns`, Can not separate alignment for individual `ResponsiveColumns`**
+    - **Currently only applies to all `ResponsiveColumns`, You can't separate alignment for individual `ResponsiveColumns`**
 - `addColumn(ResponsiveColumn column)`
     - _Adds a column to the layout similar to `.addComponent(Component component)`._
 
