@@ -1,6 +1,6 @@
 ## Class `ResponsiveLayout`
 _This is at the core of the layout, its only purpose is to hold the ResponsiveRow objects_
-
+**@Viewport("width=device-width, initial-scale=1") this is required and should be above you UI.class**
 
 ### Methods
 
