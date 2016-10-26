@@ -27,7 +27,7 @@ This is using the fluent API for Responsive Layout but the principle is the same
 ##Here is the layout that we created.
 
 ### Computer
-
+![Computer Layout](images/basic-computer)
 ### Tablet
 
 ### Phone
