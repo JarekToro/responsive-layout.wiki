@@ -4,7 +4,7 @@
 - [`ResponsiveColumn`](https://github.com/JarekToro/responsive-layout/wiki/API-%7C-ResponsiveColumn)
 
 ## Examples
-- [Basic](https://github.com/JarekToro/responsive-layout/wiki/Examples)
+- [Basic](https://github.com/JarekToro/responsive-layout/wiki/Basic)
 - [Sample Menu](https://github.com/JarekToro/responsive-layout/wiki/Sample-Menu)
 
 ## Grid Concept
