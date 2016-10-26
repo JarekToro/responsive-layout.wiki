@@ -5,6 +5,7 @@
 
 ## Examples
 - [Basic](https://github.com/JarekToro/responsive-layout/wiki/Basic)
+- [Nesting](https://github.com/JarekToro/responsive-layout/wiki/Nesting)
 - [Sample Menu](https://github.com/JarekToro/responsive-layout/wiki/Sample-Menu)
 
 ## Grid Concept
