@@ -5,7 +5,7 @@
 
 ## Examples
 - [Basic](https://github.com/JarekToro/responsive-layout/wiki/Examples)
-- [Sample Menu](https://github.com/JarekToro/responsive-layout/wiki/API-%7C-Sample-Menu)
+- [Sample Menu](https://github.com/JarekToro/responsive-layout/wiki/Sample-Menu)
 
 ## Grid Concept
 - [The Grid System](https://github.com/JarekToro/responsive-layout/wiki/The-Grid-System)
