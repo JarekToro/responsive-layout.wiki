@@ -4,8 +4,8 @@
 - [`ResponsiveColumn`](https://github.com/JarekToro/responsive-layout/wiki/API-%7C-ResponsiveColumn)
 
 ## Examples
-- [`Basic`](https://github.com/JarekToro/responsive-layout/wiki/Examples)
-- [`Sample Menu`](https://github.com/JarekToro/responsive-layout/wiki/API-%7C-Sample-Menu)
+- [Basic](https://github.com/JarekToro/responsive-layout/wiki/Examples)
+- [Sample Menu](https://github.com/JarekToro/responsive-layout/wiki/API-%7C-Sample-Menu)
 
 ## Grid Concept
-- [`The Grid System`](https://github.com/JarekToro/responsive-layout/wiki/The-Grid-System)
+- [The Grid System](https://github.com/JarekToro/responsive-layout/wiki/The-Grid-System)
