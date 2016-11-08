@@ -1,76 +1,70 @@
-# This is the menu we will be making
-
-![Image of radness](https://raw.githubusercontent.com/Jayrok94/ResponsiveLayout/master/readme-resources/demo.gif)
-
+## Menu Example Code
+_Updated: **11/8/16** by Jarek Toro_
 
 
-### Lets start with the layout [helpful  picture for step 1](https://raw.githubusercontent.com/Jayrok94/ResponsiveLayout/master/readme-resources/stage1.PNG)
+## This is the menu we will be making 
+
+
+         
+<img src="https://github.com/JarekToro/responsive-layout/blob/master/readme-resources/demo.gif" width="500">
+
+
+
+### Lets start with the layout 
+<img src="https://github.com/JarekToro/responsive-layout/blob/master/readme-resources/stage1.PNG" width="500">
 
 ```java
-
-
  protected void init(VaadinRequest vaadinRequest) {
 
          @Override
             protected void init(VaadinRequest vaadinRequest) {
 
-
                 setSizeFull(); // set the size of the UI to fill the screen
 
 
-					// Here is where the magic happens
                 ResponsiveLayout responsiveLayout = new ResponsiveLayout();
                 responsiveLayout.setSizeFull();
-
+                setContent(responsiveLayout);
 
 
 					// ResponsiveLayouts have rows
 					// Our first row will contain our 2 Columns
 					// The Menu Column & the Main Column
-                ResponsiveRow rootRow = new ResponsiveRow();
+                ResponsiveRow rootRow = responsiveLayout.addRow();
                 rootRow.setHeight("100%");
-                responsiveLayout.addRow(rootRow);
 ```
-> Lets take a second to explain how columns and rows work
->
-> A Row splits up the page horizontally. You'll need a few of these to break up the content.
->
-> A column divides the row into vertical spaces within the row. They can take up to 1/12 of the space all the way to 12/12 of the spaces.
+* [For a deeper div into how columns and rows work lick here](https://github.com/JarekToro/responsive-layout/wiki/The-Grid-System) *
+- Or google it :sweat_smile: -
 
 **Ok back to the code**
 
 ```
+					
+                    //This is a convienece constructor
+                    //First Param is the size for DisplaySize.XS
+                    //Second Param is the size for DisplaySize.SM
+                    //Third Param is the size for DisplaySize.MD
+                    //Fourth Param is the size for DisplaySize.LG
 
-					// Here we take the side menu and assign the amount of spaces
-					// we want the column to take depending
-					// on the size of the screen we are on.
-					// So for the side menu it takes up 12/12 spaces on a mobile phone and tablet
-					// Then on computer screens and wide screen monitors it only takes up 2/12;
                 ResponsiveColumn sideMenuCol = new ResponsiveColumn(12, 12, 2, 2);
-
-                // The main Column also takes up 12/12 on the mobile and tablet.
-                // But for computer screens we want to have it to the right of the Menu
-                // so we tell it 10/12
-                ResponsiveColumn mainSectionCol = new ResponsiveColumn(12, 12, 10, 10);
-
                 rootRow.addColumn(sideMenuCol);
-                rootRow.addColumn(mainContentCol);
 
-                mainSectionLayout.addRow(testSubjectsRow);
+                // Fluent API
+                ResponsiveColumn mainSectionCol = rootRow.addColumn().withDisplaySize(12,12,10,10);
 
-                setContent(responsiveLayout);
 
 
 ```
 
 
-### So now that the layout is there lets add the Menu [helpful picture for step 2](https://raw.githubusercontent.com/Jayrok94/ResponsiveLayout/master/readme-resources/stage2.PNG)
+### So now that the layout is there lets add the Menu 
+<img src="https://github.com/JarekToro/responsive-layout/blob/master/readme-resources/stage2.PNG" width="500">
+
 ___________________________________________
 
 
 
 ```java
-
 
 // continuing from last code blurb
 
@@ -78,7 +72,7 @@ ___________________________________________
 					// The menu itself is just a Row
 					// Oh did i mention that rows and columns are nestable - Rad
 
-                ResponsiveColumn menu = new ResponsiveColumn();
+                ResponsiveRow menu = new ResponsiveRow();
 
 					// This is the profile image we just set 12
 					// because no matter what we want 12/12 spaces taken
@@ -98,39 +92,41 @@ ___________________________________________
 					// 3+3+3+3 = 12
 					// 4 buttons will fit perfectly in one row
 
-                ResponsiveColumn homeCol = new ResponsiveColumn(12, 3, 12);
-                homeCol(/* button, label, etc */);
+                ResponsiveColumn homeCol = new ResponsiveColumn(12, 3, 12, 12);
+                homeCol.setComponent(/* button, label, etc */);
 
-                ResponsiveColumn testersCol = new ResponsiveColumn(12, 3, 12);
-                testersCol(/* button, label, etc */);
-                testersCol(Column.DisplaySize.XS, false);
+                ResponsiveColumn testersCol = new ResponsiveColumn(12, 3, 12, 12);
+                testersCol.setComponent(/* button, label, etc */);
 
-                ResponsiveColumn analyzeCol = new ResponsiveColumn(12, 3, 12);
-                analyzeCol(/* button, label, etc */);
+                ResponsiveColumn analyzeCol = new ResponsiveColumn(12, 3, 12, 12);
+                analyzeCol.setComponent(/* button, label, etc */);
 
                 // We can also set the visibility depending on what screen they are on
                 // this hids the menu buttons when on mobile
 
-                analyzeCol(Column.DisplaySize.XS, false);
+                analyzeCol.addVisibilityRule(Column.DisplaySize.XS, false);
 
-                ResponsiveColumn reportCol = new ResponsiveColumn(12, 3, 12);
-                reportCol(/* button, label, etc */);
-                reportCol(Column.DisplaySize.XS, false);
 
                 menu.addColumn(profileCol);
                 menu.addColumn(homeCol);
                 menu.addColumn(testersCol);
                 menu.addColumn(analyzeCol);
-                menu.addColumn(reportCol);
+
+                 //Fluent API
+
+                ResponsiveColumn reportCol = menu.addColumn()
+                .withDisplaySize(12,3,12,12)
+                .withVisibilityRule(DisplaySize.XS, false)
+                .withComponent(/* button, label, etc */);
 
                 sideMenuCol.setComponent(menu);
 
 
 
 ```
+### and now setting the main content 
+<img src="https://github.com/JarekToro/responsive-layout/blob/master/readme-resources/stage3.PNG" width="500">
 
-
-### and now setting the main content [helpful picture for stage 3](https://raw.githubusercontent.com/Jayrok94/ResponsiveLayout/master/readme-resources/stage3.PNG)
 
 ```
 
@@ -138,7 +134,7 @@ ___________________________________________
 					// Here we are creating a new responsiveLayout to house the multiple rows
 					// for the main content
 
- 					ResponsiveLayout mainContentLayout = new ResponsiveLayout();
+ 				ResponsiveLayout mainContentLayout = new ResponsiveLayout();
 
                 mainContentCol.setComponent(mainContentLayout);
 
@@ -146,18 +142,20 @@ ___________________________________________
 					// simple row with one column that takes 3/12 spaces
 					// and then the row centers that column to the middle
                 ResponsiveRow titleRow = new ResponsiveRow();
-                ResponsiveColumn titleCol = new ResponsiveColumn(3);
                 titleRow.setDefaultComponentAlignment(Alignment.MIDDLE_CENTER);
 
                 Label title = new Label("Test Subjects");
+                titleRow.setMargin(true);
 
+                
+                ResponsiveColumn titleCol = new ResponsiveColumn(3);
                 titleCol.setComponent(title);
                 titleRow.addColumn(titleCol);
-                titleRow.setMargin(true);
+
                 mainSectionLayout.addRow(titleRow);
 
 
-					// Here we have a new Row just for the test subjects
+				// Here we have a new Row just for the test subjects
 
                 ResponsiveRow testSubjectsRow = new ResponsiveRow();
 
@@ -170,12 +168,12 @@ ___________________________________________
                 // 3/12 on wide computer screens
 
                     ResponsiveColumn testerCol = new ResponsiveColumn(12, 6, 4, 3);
-                    testerCol.setComponant(new Panel());
+                    testerCol.setComponant(new Panel(/* set size full */));
                     testSubjectsRow.addColumn(testerCol);
 
                 }
 
-					// sets spacing between the columns and margin around the whole row
+				// sets spacing between the columns and margin around the whole row
 
                 testSubjectsRow.setHorizontalSpacing(true);
                 testSubjectsRow.setVerticalSpacing(true);
@@ -183,8 +181,6 @@ ___________________________________________
 
                 mainSectionLayout.addRow(testSubjectsRow);
 
-
-                setContent(responsiveLayout);
             }
     }
 
